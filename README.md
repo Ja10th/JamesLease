@@ -67,3 +67,4 @@ npm test
 Browser checks use `http://127.0.0.1:3002` by default; override `TEST_URL` if needed. Tests cover routes/metadata, service accordion, interactive source references and keyboard tabs, FAQs, email-draft behavior, mobile menu, 404 status, browser errors, third-party requests, and horizontal fit across five viewport widths. Axe checks common WCAG A/AA rules on six pages. Automated results do not amount to a complete accessibility audit or guarantee.
 
 `tests/results.json` and `tests/accessibility.json` record the final run. Design reference methodology and asset provenance: `DESIGN-RESEARCH.md`.
+# JamesLease
