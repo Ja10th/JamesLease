@@ -1,0 +1,1 @@
+export default function Mark({className=''}:{className?:string}){return <svg className={className} width="40" height="40" viewBox="0 0 48 48" fill="none" aria-hidden="true">{[0,45,90,135].map(angle=><path key={angle} d="M21 1H27V47H21Z" transform={`rotate(${angle} 24 24)`} fill="currentColor"/>)}</svg>;}

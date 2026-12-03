@@ -1,0 +1,6 @@
+'use client';
+import {useState} from 'react';
+import Link from 'next/link';
+import {ArrowUpRight,Minus,Plus,Check} from 'lucide-react';
+import {services} from '@/content/site';
+export default function Services({expanded=false}:{expanded?:boolean}){const [selected,setSelected]=useState(expanded?'abstraction':'abstraction');return <div className="services-list">{services.map(s=><section key={s.id} className={'service-row '+(selected===s.id?'is-open':'')}><h3><button id={'service-'+s.id} aria-expanded={selected===s.id} aria-controls={'panel-'+s.id} onClick={()=>setSelected(selected===s.id?'':s.id)}><span className="service-num">{s.number}</span><span>{s.title}</span><span className="service-toggle">{selected===s.id?<Minus size={22}/>:<Plus size={22}/>}</span></button></h3>{selected===s.id&&<div id={'panel-'+s.id} role="region" aria-labelledby={'service-'+s.id} className="service-details"><div><span className="eyebrow">{s.tag}</span><p>{s.description}</p><Link href={'/contact?service='+s.id} className="text-arrow">Discuss this service <ArrowUpRight size={16}/></Link></div><ul>{s.items.slice(0,expanded?6:4).map(item=><li key={item}><Check size={12}/>{item}</li>)}</ul></div>}</section>)}</div>;}

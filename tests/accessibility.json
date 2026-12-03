@@ -1,0 +1,26 @@
+[
+  {
+    "route": "/",
+    "violations": []
+  },
+  {
+    "route": "/services",
+    "violations": []
+  },
+  {
+    "route": "/about",
+    "violations": []
+  },
+  {
+    "route": "/example",
+    "violations": []
+  },
+  {
+    "route": "/contact",
+    "violations": []
+  },
+  {
+    "route": "/privacy",
+    "violations": []
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "checks": 12,
+  "passed": [
+    "All seven pages render with correct title, language and main landmark",
+    "Service accordion opens and closes with accurate expanded states",
+    "Interactive register links selected terms to corresponding fictional source evidence",
+    "Example tabs support keyboard arrow navigation",
+    "FAQ expands with native accessible details behavior",
+    "Contact prepares accurate mailto draft without transmitting enquiry data or falsely claiming delivery",
+    "Enquiry data is not persisted across a fresh page load",
+    "No serious/critical automated WCAG A/AA violations across six checked pages",
+    "All seven pages fit 360, 390, 768, 1024 and 1440px viewports",
+    "Mobile menu opens, closes with Escape and navigates correctly",
+    "Custom 404 returns correct status and offers a route home",
+    "No browser exceptions and no third-party runtime requests"
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "date": "2026-12-03T13:03:39.092Z"
+}

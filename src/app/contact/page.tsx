@@ -1,0 +1,7 @@
+import type {Metadata} from 'next';
+import {ArrowUpRight,ArrowRight} from 'lucide-react';
+import {CopyEmail} from '@/components/Shell';
+import Enquiry from '@/components/Enquiry';
+import {site} from '@/content/site';
+export const metadata:Metadata={title:'Discuss a project'};
+export default function Page(){return <main id="main"><section className="inner-hero section-wrap contact-page-hero"><span className="section-kicker">LET’S TALK / THE NEXT STEP</span><h1>Every clear brief starts<br/><em>with a conversation.</em></h1></section><section className="contact-page section-wrap"><aside><span className="section-kicker">CONTACT JAMES DIRECTLY</span><h2>Tell me what you have.<br/>We’ll discuss<br/><em>what you need.</em></h2><p>An individual agreement, a batch of leases or a backlog to organise. A short outline is enough to get the conversation started.</p><a href={'mailto:'+site.email} className="contact-direct">{site.email}<ArrowUpRight size={18}/></a><CopyEmail/><div className="contact-expect"><span className="eyebrow">WHAT HAPPENS NEXT</span><ol><li>Outline the documents and your priorities.</li><li>Discuss the format, scope and timing.</li><li>Agree fees and document handling before work begins.</li></ol></div><span className="contact-small">No confidential document uploads on this website.<br/>Please agree secure sharing arrangements first.</span></aside><Enquiry/></section></main>;}
