@@ -34,6 +34,9 @@
 .perspective-body h2>span{color:#868c7f}
 .inner-hero>.section-kicker,.inner-intro>span,.inner-intro>p,.full-service-index>span:first-child,.full-service-index>.eyebrow,.full-service-body>p,.full-service-body li,.deliverable>.section-kicker,.deliverable>p,.scope-note>.section-kicker,.scope-note p,.step-number,.approach-steps p,.approach-steps li,.about-biography>.section-kicker,.about-biography>p,.bio-contact>.eyebrow,.copy-email>.text-link,.independent-note>.section-kicker,.contact-page aside>.section-kicker,.contact-page aside>p,.contact-expect>.eyebrow,.contact-expect>ol,.contact-small,.example-explainer>.section-kicker,.example-explainer p,.legal-page>.section-kicker,.legal-page .legal-intro,.legal-page section p{color:#606c55}
 .enquiry-form>.section-kicker,.enquiry-form label,.enquiry-notice,.enquiry-form input::placeholder,.enquiry-form textarea::placeholder,.draft-result>.section-kicker,.draft-result>p,.draft-result pre,.draft-address{color:#556748}
+body{font-size:16px}
+main p{font-size:16px!important}
+main li{font-size:14px!important}
 .paper-mini,.paper-bottom,.document-line,.clause-heading{color:#5b6c4c}
 .example-tabs button[aria-selected=true]>span{color:#536a40}
 .register-fields button div>span{color:#bdccaa}
